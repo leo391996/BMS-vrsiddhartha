@@ -1,0 +1,38 @@
+/* .container{
+    height:745px; 
+    width:100%;
+    background-color: #2eb014;
+} */
+.first{
+    height:350px;
+    width:100%;
+    margin-top: 1%;
+
+}
+.second{
+    height:372px;
+    width:100%;
+    margin-top: 1%;
+} 
+/* .voltage{
+    width:50%;
+    background-color: blue;
+    height:372px;
+    margin-left: -7%;
+} */
+/* .current{
+    width:50%;
+    background-color: aqua;
+    height:372px;
+} */
+/* .soc{
+    width:50%;
+    background-color: rgb(242, 0, 255);
+    height:372px;
+    margin-left: -7%;
+}
+.kmph{
+    width:50%;
+    background-color: rgb(255, 0, 0);
+    height:372px;
+} */

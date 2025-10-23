@@ -1,0 +1,32 @@
+/* .container{
+    height:745px;
+    width:100%;
+    background-color: #2eb014;
+} */
+.first{
+    height:350px;
+    width:100%;
+    margin-top: 1%;
+}
+.second{
+    /* height:372px; */
+    /* width:109.4%; */
+    margin-top: 1%;
+    width:180%;
+    /* margin-left: -20%; */
+}
+.voltage{
+    width:200%;
+    /* background-color: blue; */
+    /* height:372px; */
+    /* margin-left: -7%; */
+}
+.current{
+    width:200%;
+    /* background-color: aqua; */
+    /* height:372px; */
+}
+.soc{
+    width:100%;
+    margin-left: -3%;
+}

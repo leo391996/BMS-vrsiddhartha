@@ -1,0 +1,29 @@
+ <div class="container-fluid custom-container"> 
+  <div class="row">
+    <div class="col-12 col-xs-6 col-sm-12 col-md-8 col-lg-6 col-xl-6 col-xxl-6 soc d-flex flex-column align-items-center ">
+      <div id="chart1" >  
+      <apx-chart
+      [series]="soc.series"
+      [chart]="soc.chart"
+      [plotOptions]="soc.plotOptions"
+      [labels]="soc.labels"
+      [series]="socvalue">
+    </apx-chart>
+    <p class="soc1 text-center">&nbsp;&nbsp;Volt: {{this.sumvolt}} V&nbsp;&nbsp; Curr: {{this.current}} A</p>
+      </div>
+    </div>
+
+    <div class="col-12 col-xs-6 col-sm-12 col-md-8 col-lg-6 col-xl-6 col-xxl-6 kmph d-flex flex-column align-items-center">
+      <div id="chart2">
+      <apx-chart
+      [series]="kmph.series"
+      [chart]="kmph.chart"
+      [plotOptions]="kmph.plotOptions"
+      [labels]="kmph.labels"
+      [series]="kmphvalue">
+    </apx-chart>
+    <p class="soc3 text-center" >&nbsp;&nbsp;MotorSpeed:{{this.MotorSpeed}}RPM</p>
+    </div>
+    </div>
+  </div>
+</div>

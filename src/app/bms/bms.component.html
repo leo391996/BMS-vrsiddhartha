@@ -1,0 +1,78 @@
+ 
+   <div class="container-fluid custom-container"> 
+        <div class="row vertical-row1">
+            <div class="col-12 col-xs-2 col-sm-2 col-md-8 col-lg-12 col-xl-12 col-xxl-12"  style="width: 100%;">
+                <div class="chart2">
+                <highcharts-chart 
+                [Highcharts]="Highcharts" 
+                [options]="batterychart"
+                [(update)]="updateFlag">
+               </highcharts-chart>
+            </div>
+            </div> 
+        </div>
+        <div class="row  vertical-row2">
+            <div class="col-12 col-xs-2 col-sm-2 col-md-8 col-lg-12 col-xl-12 col-xxl-12" style=margin-top:0.3%;>
+                <ul class="list-inline d-flex flex-wrap justify-content-between align-items-center">
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" (click)="showComponent1()" >
+                      𝗗𝗮𝘁𝗮 𝗺𝗼𝗻𝗶𝘁𝗼𝗿𝗶𝗻𝗴
+                    </button>
+                  </li>
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" (click)="showComponent2()" disabled>
+
+                      𝗔𝗰𝘁𝗶𝘃𝗲 𝗘𝗾𝘂𝗶𝗹𝗶𝗯𝗿𝗶𝘂𝗺
+                    </button>
+                  </li>
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" (click)="showComponent3()" disabled>
+                      𝗣𝗮𝗿𝗮𝗺𝗲𝘁𝗲𝗿 𝘀𝗲𝘁𝘁𝗶𝗻𝗴
+                    </button>
+                  </li>
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" (click)="showComponent4()" disabled>
+                      𝗥𝗲𝗮𝗱𝗽𝗮𝗿𝗮𝗺
+                    </button>
+                  </li>
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" (click)="showComponent5()" disabled>
+                      𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴 𝗺𝗼𝗱𝗲𝗹
+                    </button>
+                  </li>
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" (click)="showComponent6()" disabled>
+                      𝗔𝗹𝗮𝗿𝗺 𝗵𝗶𝘀𝘁𝗼𝗿𝘆
+                    </button>
+                  </li>
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" (click)="showComponent7()" disabled>
+
+                      𝗕𝗠𝗦 𝘂𝗽𝗴𝗿𝗮𝗱𝗲
+                    </button>
+                  </li>
+                  </ul>
+              </div>
+        </div> 
+        <div class="row  vertical-row3">
+          <div class="col-12 col-xs-8 col-sm-2 col-md-8 col-lg-12 col-xl-12 col-xxl-12">
+                <div *ngIf="showDiv1">          
+                  <app-monitor></app-monitor>
+                </div>
+            
+                <div *ngIf="showDiv2">
+                </div>
+                <div *ngIf="showDiv3">
+                </div>
+                <div *ngIf="showDiv4">
+                </div>
+                <div *ngIf="showDiv5">
+                </div>
+                <div *ngIf="showDiv6">
+                </div>
+                <div *ngIf="showDiv7">
+                </div>
+              </div>
+        </div>
+      </div>
+      

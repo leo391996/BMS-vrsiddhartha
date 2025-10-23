@@ -1,0 +1,105 @@
+<div class="container text-center" class="scrollable-div">
+    <div class="row topbar">
+         <div class="col ">
+           <ul class="list-group list-group-horizontal-sm   list">  
+            <li class="list-group-item"><button type="button" class="btn btn-outline-warning custom-width"(click)="exportToExcel()" > 𝗘𝘅𝗰𝗲𝗹</button></li>
+            <li class="list-group-item"><button type="button" class="btn btn-outline-warning custom-width" (click)="exportToPDF()">𝗣𝗗𝗙</button></li>
+           </ul>
+         </div>
+    </div>
+    <!-- <div class="row tablebar" >
+      <div class="col ">
+        <div class="table-container">
+            <table class="table table-striped" >
+              <thead>
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">Date and Time</th>
+                  <th scope="col">Voltage</th>
+                  <th scope="col">Current</th>
+                  <th scope="col">SOC</th>
+                  <th scope="col">Date and Time for KMPH</th>
+                  <th scope="col">KMPH</th>
+                  <th scope="col">DateandTime for motorspeed</th>
+                  <th scope="col">Motorspeed</th>
+                  <th scope="col">DateandTime for motorcurrent</th>
+                  <th scope="col">Motorcurrent</th>
+                  <th scope="col">DateandTime for motorvoltage</th>
+                  <th scope="col">Motorvoltage</th>
+               </tr>
+             </thead>
+             <tbody>
+                
+                  <tr  *ngFor="let value of voltageappenddata| paginate: { itemsPerPage: itemsPerPage, currentPage: currentPage }; let i = index  ">
+                    <td>{{ (currentPage - 1) * itemsPerPage + i + 1 }}</td>
+                   <td>{{alltimestamparrays2[i]}}</td>
+                   <td>{{allvoltagearrays[i]}}</td>
+                    <td>{{allcurrentarrays[i]}}</td>
+                    <td>{{allsocarrays[i] }}</td>
+                    <td>{{allkmphtimestamparrays[i] }}</td>
+                    <td>{{allkmpharrays[i] }}</td>
+                    <td>{{speedappendtime[i] }}</td>
+                    <td>{{speedappenddata[i] }}</td>
+                    <td>{{currentappendtime[i] }}</td>
+                    <td>{{currentappenddata[i] }}</td> 
+                    <td>{{voltageappendtime[i] }}</td>
+                    <td>{{voltageappenddata[i] }}</td>
+                 </tr>
+
+             </tbody>
+            </table>
+        </div>
+        <pagination-controls (pageChange)="currentPage = $event"></pagination-controls>    
+      </div>
+    </div> -->
+    <div class="row tablebar">
+      <div class="col">
+        <div class="table-container">
+          <table class="table table-striped">
+            <thead>
+              <tr>
+                <th scope="col" *ngIf="showSNoAndDateHeader">S.No</th>
+                <th scope="col" *ngIf="showSNoAndDateHeader">Date</th>
+                <th scope="col">Voltages</th>
+                <th scope="col">Current</th>
+                <th scope="col">Soc</th>
+                <th scope="col">Kmph</th>
+                <th scope="col">Motor Speed</th>
+                <th scope="col">Motor Current</th>
+                <th scope="col">Motor Voltage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <ng-container *ngFor="let value of convertedTimestamps; let i = index">
+                <tr>
+                  <!-- <td>{{ i + 1 }}</td>
+                  <td >{{ convertedTimestamps[i] }}</td>
+                  <td >{{ Voltages[i] }}</td>
+                  <td >{{ Current[i] }}</td>
+                  <td >{{ Soc[i] }}</td>
+                  <td >{{ kmph[i] }}</td>
+                  <td >{{ motorspeed[i] }}</td>
+                  <td >{{ motorcurrent[i] }}</td>
+                  <td >{{ motorvoltage[i] }}</td> -->
+                  <td *ngIf="showSNoAndDate && i < 200">{{ i + 1 }}</td>
+                  <td *ngIf="showSNoAndDate && i < 200">{{ convertedTimestamps[i] }}</td>
+                  <td *ngIf="showSNoAndDate && i < 200">{{ Voltages[i] }}</td>
+                  <td *ngIf="showSNoAndDate && i < 200">{{ Current[i] }}</td>
+                  <td *ngIf="showSNoAndDate && i < 200">{{ Soc[i] }}</td>
+                  <td *ngIf="showSNoAndDate && i < 200">{{ kmph[i] }}</td>
+                  <td *ngIf="showSNoAndDate && i < 200">{{ motorspeed[i] }}</td>
+                  <td *ngIf="showSNoAndDate && i < 200">{{ motorcurrent[i] }}</td>
+                  <td *ngIf="showSNoAndDate && i < 200">{{ motorvoltage[i] }}</td>
+                </tr>
+              </ng-container>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    
+    
+    
+    
+</div>
+

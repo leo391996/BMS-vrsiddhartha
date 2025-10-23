@@ -1,0 +1,170 @@
+<div class="container-fluid ">
+    <div class="row ">
+      <div class="col-12 col-xs-2 col-sm-2 col-md-8 col-lg-12 col-xl-12 col-xxl-12" >
+        <div class="table-responsive">
+        <table class="table table-dark custom-table" >
+      <thead>
+            <tr>
+              <th scope="col">Battery Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Max Volt:&nbsp;&nbsp;&nbsp;&nbsp;{{maxvolt}}&nbsp;V</td>
+              <td>Max Cell Pos:&nbsp;&nbsp;&nbsp;&nbsp;{{maxcellpos}}</td>
+              <td>Max Temp:&nbsp;&nbsp;&nbsp;&nbsp;{{maxtemp}}&nbsp;°C</td>
+              <td>Max Temp Pos:&nbsp;&nbsp;&nbsp;&nbsp;{{maxtemspos}}</td>
+              <td>Chg Mos:&nbsp;&nbsp;&nbsp;&nbsp;{{chgmos1 }}</td>
+            </tr>
+            <tr>
+              <td>Min Volt:&nbsp;&nbsp;&nbsp;&nbsp;{{minvolt}}V</td>
+              <td>Min Cell Pos:&nbsp;&nbsp;&nbsp;&nbsp;{{mincellpos}}</td>
+              <td>Min Temp:&nbsp;&nbsp;&nbsp;&nbsp;{{mintemp}}&nbsp;°C</td>
+              <td>Min Temp Pos:&nbsp;&nbsp;&nbsp;&nbsp;{{mintemppos}}</td>
+              <td>Dischg Mos:&nbsp;&nbsp;&nbsp;&nbsp;{{dischargemos1}}</td>
+            </tr>
+            <tr>
+              <td>Cells num:&nbsp;&nbsp;&nbsp;&nbsp;{{cellnum}}</td>
+              <td>NTC num:&nbsp;&nbsp;&nbsp;&nbsp;{{ntcnum}}</td>
+              <td>Remain cap:&nbsp;&nbsp;&nbsp;&nbsp;{{remaincap}}&nbsp;Ah</td>
+              <td>BMS Life:&nbsp;&nbsp;&nbsp;&nbsp;{{bmslife}}</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>DI1 status:&nbsp;&nbsp;&nbsp;&nbsp;{{di1status1}}</td>
+              <td>DI2 status:&nbsp;&nbsp;&nbsp;&nbsp;{{di2status2}}</td>
+              <td>DI3 status:&nbsp;&nbsp;&nbsp;&nbsp;{{di3status3}}</td>
+              <td>DI4 status:&nbsp;&nbsp;&nbsp;&nbsp;{{di4status4}}</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>DO1 status:&nbsp;&nbsp;&nbsp;&nbsp;{{do1status1}}</td>
+              <td>DO2 status:&nbsp;&nbsp;&nbsp;&nbsp;{{do2status2}}</td>
+              <td>DO3 status:&nbsp;&nbsp;&nbsp;&nbsp;{{do3status3}}</td>
+              <td>DO4 status:&nbsp;&nbsp;&nbsp;&nbsp;{{do4status4}}</td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-12 col-xs-2 col-sm-2 col-md-8 col-lg-12 col-xl-12 col-xxl-12 " >
+        <div class="table-responsive">
+        <table class="table table-dark custom-table" >
+      <thead>
+            <tr>
+              <th scope="col">Cell Voltage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1~10:</td>
+              <td>{{cellvoltage1}}</td>
+              <td>{{cellvoltage2}}</td>
+              <td>{{cellvoltage3}}</td>
+              <td>{{cellvoltage4}}</td>
+              <td>{{cellvoltage5}}</td>
+              <td>{{cellvoltage6}}</td>
+              <td>{{cellvoltage7}}</td>
+              <td>{{cellvoltage8}}</td>
+              <td>{{cellvoltage9}}</td>
+              <td>{{cellvoltage10}}</td>
+            </tr>
+            <tr>
+              <td>11~20:</td>
+              <td>{{cellvoltage11}}</td>
+              <td>{{cellvoltage12}}</td>
+              <td>{{cellvoltage13}}</td>
+              <td>{{cellvoltage14}}</td>
+              <td>{{cellvoltage15}}</td>
+              <td>{{cellvoltage16}}</td>
+              <td>{{cellvoltage17}}</td>
+              <td>{{cellvoltage18}}</td>
+              <td>{{cellvoltage19}}</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>21~30:</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>31~40:</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>41~48:</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      </div>
+    </div>
+    <div class="row">
+      <div  id="mapContainer" class="col-12 col-xs-2 col-sm-2 col-md-8 col-lg-12 col-xl-12 col-xxl-12 ">
+        <div class="table-responsive">
+    <table class="table table-dark custom-table" >
+      <thead>
+            <tr>
+              <th scope="col">Battery Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1~10:</td>
+              <td>{{batterytemperatue1}}</td>
+              <td>{{batterytemperatue2}}</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <tr>
+                <td>11~16</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+         </tbody>
+        </table>
+      </div>
+      </div>
+    </div>
+  </div>

@@ -1,0 +1,39 @@
+/* 
+.container-fluid{
+    height: 785px;
+    background-image: url('https://powerlab2023host.s3.ap-south-1.amazonaws.com/wepik-export-202306201104017TQj.png');
+    background-size: cover;
+    background-position: center;
+} */
+    /* #map { */
+    /* height: 700px; */
+    /* height: 100vh; */
+    /* height: 785px; */
+    /* width: 100%;
+  } */
+
+/* 
+#map {
+    height: 100%;
+    width: 100%;
+} */
+
+
+/* 
+#map {
+    height: 50vh;
+    width: 100%;
+  } */
+  /* .container-fluid {
+    height: 100vh; 
+    background-image: url('https://powerlab2023host.s3.ap-south-1.amazonaws.com/wepik-export-202306201104017TQj.png');
+    background-size: cover;
+    background-position: center;
+} */
+
+
+
+#map {
+    height: 785px;
+    width: 100%; 
+}

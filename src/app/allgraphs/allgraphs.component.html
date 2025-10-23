@@ -1,0 +1,98 @@
+<div class="container-fluid custom-container"> 
+    <div class="row header"  >
+            <div class="col">
+                <ul class="list-inline d-flex justify-content-center">
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" (click)="showComponent1()" >
+                      𝗕𝗠𝗦 𝗰𝗵𝗮𝗿𝘁𝘀   
+                    </button>
+                  </li>
+                  </ul>
+              </div>
+              <div class="col">
+                <ul class="list-inline d-flex justify-content-center" (click)="showComponent2()">
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" >
+                      𝗠𝗼𝘁𝗼𝗿 𝗰𝗵𝗮𝗿𝘁𝘀
+                    </button>
+                  </li>
+                  </ul>
+              </div>
+              <div class="col">
+                <ul class="list-inline d-flex justify-content-center" (click)="showComponent3()">
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" >
+                      𝗥𝗲𝗽𝗼𝗿𝘁𝘀
+                    </button>
+                  </li>
+                  </ul>
+              </div>
+              <div class="col">
+                <ul class="list-inline d-flex justify-content-center" (click)="showComponent4()">
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" disabled>
+                      𝗥𝗲𝗮𝗱𝗽𝗮𝗿𝗮𝗺
+                    </button>
+                  </li>
+                  </ul>
+              </div>
+              <div class="col">
+                <ul class="list-inline d-flex justify-content-center" (click)="showComponent5()">
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" disabled>
+                      𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴 𝗺𝗼𝗱𝗲𝗹
+                    </button>
+                  </li>
+                  </ul>
+              </div>
+              <div class="col">
+                <ul class="list-inline d-flex justify-content-center" (click)="showComponent6()">
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" disabled>
+                      𝗔𝗹𝗮𝗿𝗺 𝗵𝗶𝘀𝘁𝗼𝗿𝘆
+                    </button>
+                  </li>
+                  </ul>
+              </div>
+              <div class="col">
+                <ul class="list-inline d-flex justify-content-center" (click)="showComponent7()">
+                  <li class="list-inline-item">
+                    <button class="btn btn-primary custom-width" disabled>
+
+                      𝗕𝗠𝗦 𝘂𝗽𝗴𝗿𝗮𝗱𝗲
+                    </button>
+                  </li>
+                  </ul>
+              </div>
+    </div>
+    <div class="row  vertical-row3">
+        <div class="divisions">
+            <div *ngIf="showDiv1">
+              <app-voltagechart></app-voltagechart>
+            </div>
+        
+            <div *ngIf="showDiv2">
+              <app-allmotorgraph></app-allmotorgraph>
+
+            </div>
+            <div *ngIf="showDiv3">
+              <app-reports></app-reports>
+            </div>
+            <div *ngIf="showDiv4">
+
+            </div>
+            <div *ngIf="showDiv5">
+
+            </div>
+            <div *ngIf="showDiv6">
+
+            </div>
+            <div *ngIf="showDiv7">
+
+            </div>
+
+          </div>
+    </div>
+  </div>
+   
+  

@@ -1,0 +1,10 @@
+/* .container-fluid {
+    width:100%;
+    min-height: 100vh;
+} */
+.custom-table {
+    border: 2px solid red;
+}
+.custom-table th, .custom-table td {
+    border: 1px dashed blue;
+}

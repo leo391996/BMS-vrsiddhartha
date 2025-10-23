@@ -1,0 +1,42 @@
+<div class="container">
+    <div class="row first">
+      <div class="col-12 col-sm-10 col-md-4 col-lg-6 col-xl-6 col-xxl-6 d-flex align-items-center justify-content-center"  >
+        <div class=" voltage d-flex align-items-center justify-content-center">
+        <highcharts-chart 
+        [Highcharts]="Highcharts" 
+        [options]="voltagechart"
+        [(update)]="updateFlag">
+       </highcharts-chart>
+      </div>
+      </div>
+      <div class="col-12 col-sm-10 col-md-4 col-lg-6 col-xl-6 col-xxl-6 d-flex align-items-center justify-content-center" >
+        <div class="current d-flex align-items-center justify-content-center">
+        <highcharts-chart 
+        [Highcharts]="Highcharts" 
+        [options]="currentchart"
+        [(update)]="updateFlag">
+       </highcharts-chart>
+    </div>
+      </div>
+    </div>
+    <div class="row second">
+        <div class="col-12 col-sm-10 col-md-4 col-lg-6 col-xl-6 col-xxl-6 d-flex align-items-center justify-content-center" >
+            <div class="soc d-flex align-items-center justify-content-center">
+          <highcharts-chart 
+          [Highcharts]="Highcharts" 
+          [options]="socchart"
+          [(update)]="updateFlag">
+         </highcharts-chart>
+        </div>
+        </div>
+        <div class="col-12 col-sm-10 col-md-4 col-lg-6 col-xl-6 col-xxl-6 d-flex align-items-center justify-content-center" >
+            <div class="kmph d-flex align-items-center justify-content-center">
+          <highcharts-chart 
+          [Highcharts]="Highcharts" 
+          [options]="kmphchart"
+          [(update)]="updateFlag">
+         </highcharts-chart>
+        </div>
+        </div>
+      </div>
+</div>
